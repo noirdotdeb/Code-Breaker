@@ -20,6 +20,15 @@ Code Breaker is a vanilla HTML/CSS/JS take on the classic number guessing game, 
 
 No Bootstrap, Tailwind, or external UI frameworks were used.
 
+
+---
+
+## Browser Compatibility
+
+Code Breaker runs directly in modern browsers without requiring a build process, package installation, or development server.
+
+It uses standard HTML, CSS, and JavaScript APIs.
+
 ---
 
 ## Project Structure
